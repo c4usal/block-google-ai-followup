@@ -1,0 +1,37 @@
+#bgaf-followup-banner {
+  position: fixed;
+  left: 50%;
+  bottom: 96px;
+  transform: translateX(-50%);
+  z-index: 2147483646;
+  max-width: min(560px, calc(100vw - 24px));
+  padding: 12px 16px;
+  border-radius: 12px;
+  background: #1f1f1f;
+  color: #f1f3f4;
+  font: 13px/1.45 "Google Sans", "Segoe UI", system-ui, sans-serif;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.28);
+  pointer-events: none;
+  text-align: center;
+}
+
+#bgaf-followup-banner strong {
+  font-weight: 600;
+}
+
+#bgaf-followup-banner em {
+  font-style: normal;
+  color: #8ab4f8;
+}
+
+textarea[data-bgaf-locked="1"],
+button[data-bgaf-locked="1"],
+[role="button"][data-bgaf-locked="1"] {
+  opacity: 0.45 !important;
+  cursor: not-allowed !important;
+  filter: grayscale(0.2);
+}
+
+.bgaf-hidden-chip {
+  display: none !important;
+}

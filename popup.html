@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Block Google AI Follow-ups</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Block AI Follow-ups</h1>
+      <p class="subtitle">
+        One Google AI Mode answer is allowed. Follow-up conversation is blocked.
+      </p>
+
+      <label class="toggle-row" for="enabled">
+        <span>Enabled</span>
+        <input id="enabled" type="checkbox" checked />
+      </label>
+
+      <p id="status" class="status">Protecting AI Mode conversations</p>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
